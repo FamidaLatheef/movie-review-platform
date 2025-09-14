@@ -1,9 +1,3 @@
 # Ignore environment variables
 .env
 
-# Node modules
-node_modules/
-client/node_modules/
-
-# React build folder
-client/build/
